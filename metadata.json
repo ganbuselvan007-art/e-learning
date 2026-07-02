@@ -1,0 +1,6 @@
+{
+  "name": "E-Learning Platform",
+  "description": "An industry-grade course management and learning app supporting enrollment, content playback, progress tracking, and certification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
